@@ -1,0 +1,46 @@
+b100 real 0 errors 381
+b100 real 1 errors 431
+b100 real 2 errors 384
+b100 real 3 errors 393
+b100 real 4 errors 415
+b100 conv 0 errors 238
+b100 conv 1 errors 298
+b100 conv 2 errors 216
+b100 conv 3 errors 222
+b100 conv 4 errors 281
+b100 gen_f5 0 errors 402
+b100 gen_f5 1 errors 381
+b100 gen_f5 2 errors 419
+b100 gen_f5 3 errors 407
+b100 gen_f5 4 errors 412
+b500 real 0 errors 153
+b500 real 1 errors 154
+b500 real 2 errors 161
+b500 real 3 errors 148
+b500 real 4 errors 170
+b500 conv 0 errors 116
+b500 conv 1 errors 109
+b500 conv 2 errors 91
+b500 conv 3 errors 139
+b500 conv 4 errors 112
+b500 gen_f5 0 errors 175
+b500 gen_f5 1 errors 180
+b500 gen_f5 2 errors 178
+b500 gen_f5 3 errors 179
+b500 gen_f5 4 errors 187
+                       inside_digit  ...  mc_entropy
+budget cond   group                  ...            
+b100   conv   correct         0.682  ...       0.209
+              error           0.684  ...       1.036
+       gen_f5 correct         0.711  ...       0.160
+              error           0.705  ...       0.918
+       real   correct         0.712  ...       0.223
+              error           0.702  ...       1.011
+b500   conv   correct         0.683  ...       0.123
+              error           0.672  ...       0.970
+       gen_f5 correct         0.693  ...       0.108
+              error           0.683  ...       0.937
+       real   correct         0.700  ...       0.112
+              error           0.692  ...       0.936
+
+[12 rows x 5 columns]
