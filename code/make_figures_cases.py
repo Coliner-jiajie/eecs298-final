@@ -5,6 +5,7 @@ import argparse, numpy as np, pandas as pd, torch
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from saliency_lib import *
 p = argparse.ArgumentParser(); p.add_argument("--split", default="val", choices=["val", "test"]); a = p.parse_args()
+SUF = "" if a.split == "val" else f"_{a.split}"
 INK, INK2, SURF = "#0b0b0b", "#52514e", "#fcfcfb"
 plt.rcParams.update({"figure.facecolor": SURF, "axes.facecolor": SURF, "savefig.facecolor": SURF, "text.color": INK})
 dev = device(); _, _, xall, yall = eval_images(a.split, 1); Xall = torch.tensor(xall).unsqueeze(1).to(dev)
@@ -33,7 +34,7 @@ for cond in ["real", "gen_f5"]:
             ax.imshow(at, cmap="RdBu_r", vmin=-1, vmax=1)
             if r == 0: ax.set_title(LAB[mt], fontsize=8, color=INK2)
     fig.suptitle(f"Attribution (signed) for the PREDICTED class — correct (top 6) vs incorrect (bottom 6) digits   [{CN[cond]}, b500, seed 0, {a.split} images]", x=.01, ha="left", fontsize=8.5, color=INK2)
-    fig.tight_layout(rect=(0, 0, 1, .96)); fig.savefig(RESULTS / "figures" / f"cases_correct_vs_error_{cond}.png", dpi=150); plt.close(fig)
+    fig.tight_layout(rect=(0, 0, 1, .96)); fig.savefig(RESULTS / "figures" / f"cases_correct_vs_error_{cond}{SUF}.png", dpi=150); plt.close(fig)
 
 # ---------- Gap 2: failure cases after FULL randomization ----------
 xs, ys, _, _ = eval_images(a.split, 30); X = torch.tensor(xs).unsqueeze(1).to(dev); rows = []; keep = {}
@@ -65,5 +66,5 @@ for j, i in enumerate(idx):
             if j == 0: ax.text(-.08, .5, f"{LAB[mt]}\n{tag}", transform=ax.transAxes, ha="right", va="center", fontsize=7)
             if q == 1: ax.set_title(f"SSIM(|map|)={ss[i]:.2f}", fontsize=6.5, color=INK2)
 fig.suptitle(f"Failure cases: the {n_ex} images whose IG map stays most similar after FULL parameter\nrandomization (b500, real only, seed 0, {a.split} images; |map| shown, each map normalized)", x=.01, ha="left", fontsize=8.5, color=INK2)
-fig.tight_layout(rect=(.09, 0, 1, .96)); fig.savefig(RESULTS / "figures" / "cases_failure_after_randomization.png", dpi=150); plt.close(fig)
+fig.tight_layout(rect=(.09, 0, 1, .96)); fig.savefig(RESULTS / "figures" / f"cases_failure_after_randomization{SUF}.png", dpi=150); plt.close(fig)
 print("done")

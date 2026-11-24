@@ -1,0 +1,7 @@
+b100 gen_f5 - conv: acc diff -1.38 pts (seed-level 95% CI ±0.45; image-bootstrap [-1.58, -1.17]); macro-F1 -1.40; worst-class recall -3.14
+b100 gen_f5 - real: acc diff +0.08 pts (seed-level 95% CI ±0.28; image-bootstrap [-0.07, +0.22]); macro-F1 +0.09; worst-class recall +0.32
+b100 conv - real: acc diff +1.46 pts (seed-level 95% CI ±0.33; image-bootstrap [+1.24, +1.67]); macro-F1 +1.49; worst-class recall +3.46
+b500 gen_f5 - conv: acc diff -0.66 pts (seed-level 95% CI ±0.23; image-bootstrap [-0.80, -0.53]); macro-F1 -0.67; worst-class recall -2.07
+b500 gen_f5 - real: acc diff -0.28 pts (seed-level 95% CI ±0.24; image-bootstrap [-0.38, -0.16]); macro-F1 -0.29; worst-class recall -1.35
+b500 conv - real: acc diff +0.38 pts (seed-level 95% CI ±0.28; image-bootstrap [+0.26, +0.51]); macro-F1 +0.39; worst-class recall +0.71
+Pre-registered criterion (gen_f5 better than conv: CI of paired accuracy diff entirely > 0 in >=1 budget AND macro-F1 / worst-class recall not degraded >-0.5 pt): NOT MET  {'b100': {'ci_above_0': np.False_, 'f1_ok': np.False_, 'worst_ok': np.False_}, 'b500': {'ci_above_0': np.False_, 'f1_ok': np.False_, 'worst_ok': np.False_}}
