@@ -51,3 +51,13 @@
 
 ## D. 3 页报告与 12 页展示的建议引用子集
 报告（空间紧）：[1][2][3][4][5][6][7][10][12][13][16]；展示：以 [1][3][6][7][10][13][16] 为主，其余放备份页或 Q&A。
+
+## E. 用于对照学界共识的文献（11/24 补充核对：作者、标题、会议与年份已检索确认）
+23. Azizi, S., Kornblith, S., Saharia, C., Norouzi, M., & Fleet, D. J. (2023). Synthetic Data from Diffusion Models Improves ImageNet Classification. *Transactions on Machine Learning Research (TMLR)*, arXiv:2304.08466.（带外部预训练知识的生成器可使合成数据有益）
+24. Nie, W., Zhang, Y., & Patel, A. (2018). A Theoretical Explanation for Perplexing Behaviors of Backpropagation-based Visualizations. *Proceedings of the 35th International Conference on Machine Learning (PMLR 80)*, 3809–3818.（Guided Backprop 主要做部分输入恢复）
+25. Hendrycks, D., & Gimpel, K. (2017). A Baseline for Detecting Misclassified and Out-of-Distribution Examples in Neural Networks. *ICLR 2017*, arXiv:1610.02136.（最大 softmax 概率可检测错误分类）
+26. He, R., Sun, S., Yu, X., Xue, C., Zhang, W., Torr, P., Bai, S., & Qi, X. (2023). Is synthetic data from generative models ready for image recognition? *ICLR 2023*, arXiv:2210.07574.（合成与真实数据的域差距；用 CLIP 过滤不可靠图像）
+27. Ancona, M., Ceolini, E., Öztireli, C., & Gross, M. (2018). Towards better understanding of gradient-based attribution methods for deep neural networks. *ICLR 2018*, arXiv:1711.06104.（Gradient⊙Input 与 ε-LRP、DeepLIFT 等方法的关系）
+28. Tsipras, D., Santurkar, S., Engstrom, L., Turner, A., & Mądry, A. (2019). Robustness May Be at Odds with Accuracy. *ICLR 2019*, arXiv:1805.12152.（鲁棒训练改变梯度的感知对齐）
+29. Adebayo, J., Muelly, M., Liccardi, I., & Kim, B. (2020). Debugging Tests for Model Explanations. *Advances in Neural Information Processing Systems*, 33, arXiv:2011.05429.（解释对模型/数据缺陷的检测效果有限）
+**未检索核实、仅凭记忆的说法，引用前先核对**：Yin et al. 2019（频域视角的稳健性）、Hendrycks & Dietterich 2019（ImageNet-C）、Rudin 2019、Kindermans et al. 2019。
