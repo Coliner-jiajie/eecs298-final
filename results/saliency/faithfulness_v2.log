@@ -1,0 +1,41 @@
+b100 real 0
+b100 real 1
+b100 real 2
+b100 real 3
+b100 real 4
+b100 conv 0
+b100 conv 1
+b100 conv 2
+b100 conv 3
+b100 conv 4
+b100 gen_f5 0
+b100 gen_f5 1
+b100 gen_f5 2
+b100 gen_f5 3
+b100 gen_f5 4
+b500 real 0
+b500 real 1
+b500 real 2
+b500 real 3
+b500 real 4
+b500 conv 0
+b500 conv 1
+b500 conv 2
+b500 conv 3
+b500 conv 4
+b500 gen_f5 0
+b500 gen_f5 1
+b500 gen_f5 2
+b500 gen_f5 3
+b500 gen_f5 4
+method               gradcam  gradient  ...  random  smoothgrad
+mode        replace                     ...                    
+all_pixels  blur       0.623     0.447  ...   0.819       0.413
+            noise      0.380     0.289  ...   0.449       0.229
+            white      0.321     0.311  ...   0.393       0.241
+            zero       0.400     0.182  ...   0.681       0.182
+stroke_only blur       0.862     0.799  ...   0.932       0.783
+            noise      0.920     0.894  ...   0.962       0.888
+            zero       0.497     0.361  ...   0.678       0.340
+
+[7 rows x 8 columns]

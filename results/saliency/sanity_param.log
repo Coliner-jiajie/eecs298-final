@@ -1,0 +1,42 @@
+b100 real 0 50s
+b100 real 1 99s
+b100 real 2 147s
+b100 real 3 201s
+b100 real 4 255s
+b100 conv 0 310s
+b100 conv 1 365s
+b100 conv 2 414s
+b100 conv 3 462s
+b100 conv 4 510s
+b100 gen_f5 0 559s
+b100 gen_f5 1 608s
+b100 gen_f5 2 656s
+b100 gen_f5 3 703s
+b100 gen_f5 4 744s
+b500 real 0 783s
+b500 real 1 822s
+b500 real 2 861s
+b500 real 3 900s
+b500 real 4 939s
+b500 conv 0 978s
+b500 conv 1 1018s
+b500 conv 2 1057s
+b500 conv 3 1096s
+b500 conv 4 1136s
+b500 gen_f5 0 1177s
+b500 gen_f5 1 1217s
+b500 gen_f5 2 1258s
+b500 gen_f5 3 1299s
+b500 gen_f5 4 1339s
+                spearman_abs                ...                     
+stage                      1      2      3  ...      4      5      6
+method                                      ...                     
+gradcam                0.282  0.279  0.238  ...  0.145  0.134  0.133
+gradient               0.630  0.525  0.449  ...  0.081  0.026  0.018
+gradxinput             0.993  0.991  0.991  ...  0.398  0.363  0.357
+guided_backprop        0.941  0.864  0.798  ...  0.705  0.430  0.320
+guided_gradcam         0.387  0.351  0.323  ...  0.447  0.352  0.328
+ig                     0.993  0.992  0.992  ...  0.411  0.374  0.365
+smoothgrad             0.483  0.375  0.339  ...  0.063  0.038  0.030
+
+[7 rows x 18 columns]

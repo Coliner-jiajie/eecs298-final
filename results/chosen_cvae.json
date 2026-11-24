@@ -1,0 +1,4 @@
+{"beta": 4, "zdim": 16,
+ "rule": "smallest beta whose judge class-consistency >= 0.95 at both b100 and b500 (seed 0, validation only); larger beta only trades diversity for label fidelity",
+ "evidence": {"b100": {"beta1": 0.579, "beta2": 0.881, "beta4": 0.977, "beta8": 0.997}, "b500": {"beta1": 0.934, "beta2": 0.978, "beta4": 0.994, "beta8": 0.999}},
+ "note": "rule was fixed after seeing the tuning table (beta=1 gave poor label control at b100); disclosed as a limitation"}

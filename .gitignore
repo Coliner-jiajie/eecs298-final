@@ -1,0 +1,12 @@
+# ---- large / regenerable (kept out of git; back up separately) ----
+data/MNIST/
+results/cvae/**/*.npz
+results/cvae_tuning/
+results/**/*.pt
+results/runs_randlabel_discarded/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+.idea/
+.vscode/

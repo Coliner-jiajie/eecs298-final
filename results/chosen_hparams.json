@@ -1,0 +1,6 @@
+{
+ "lr": 0.001,
+ "wd": 0.001,
+ "dropout": 0.5,
+ "criterion": "mean validation loss over b100,b500 x seeds 0-1, real-only"
+}

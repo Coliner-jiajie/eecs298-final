@@ -1,0 +1,53 @@
+b100 real
+b100 conv
+b100 gen_f5
+b500 real
+b500 conv
+b500 gen_f5
+                              spearman_abs  ...          
+test                            cross_seed  ... shift_1px
+budget cond   method                        ...          
+b100   conv   gradcam                0.695  ...     0.914
+              gradient               0.589  ...     0.812
+              gradxinput             0.995  ...     0.854
+              guided_backprop        0.749  ...     0.960
+              guided_gradcam         0.675  ...     0.900
+              ig                     0.995  ...     0.878
+              smoothgrad             0.572  ...     0.862
+       gen_f5 gradcam                0.442  ...     0.782
+              gradient               0.606  ...     0.752
+              gradxinput             0.994  ...     0.813
+              guided_backprop        0.765  ...     0.947
+              guided_gradcam         0.440  ...     0.779
+              ig                     0.995  ...     0.840
+              smoothgrad             0.602  ...     0.797
+       real   gradcam                0.630  ...     0.856
+              gradient               0.636  ...     0.772
+              gradxinput             0.995  ...     0.830
+              guided_backprop        0.778  ...     0.956
+              guided_gradcam         0.623  ...     0.847
+              ig                     0.995  ...     0.855
+              smoothgrad             0.571  ...     0.811
+b500   conv   gradcam                0.652  ...     0.920
+              gradient               0.685  ...     0.768
+              gradxinput             0.995  ...     0.823
+              guided_backprop        0.838  ...     0.950
+              guided_gradcam         0.648  ...     0.904
+              ig                     0.995  ...     0.858
+              smoothgrad             0.634  ...     0.842
+       gen_f5 gradcam                0.596  ...     0.877
+              gradient               0.574  ...     0.724
+              gradxinput             0.995  ...     0.792
+              guided_backprop        0.782  ...     0.939
+              guided_gradcam         0.592  ...     0.859
+              ig                     0.995  ...     0.827
+              smoothgrad             0.630  ...     0.789
+       real   gradcam                0.577  ...     0.855
+              gradient               0.633  ...     0.723
+              gradxinput             0.995  ...     0.793
+              guided_backprop        0.800  ...     0.949
+              guided_gradcam         0.577  ...     0.838
+              ig                     0.995  ...     0.824
+              smoothgrad             0.589  ...     0.785
+
+[42 rows x 8 columns]
