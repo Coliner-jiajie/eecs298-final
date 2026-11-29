@@ -1,4 +1,4 @@
-"""Classification figures for the report / slides: training curves, test accuracy summary, confusion matrices (test), real vs synthetic samples, synthetic label-check quality."""
+"""Classification figures: training curves, test accuracy summary, confusion matrices (test), real vs synthetic samples, synthetic label-check quality."""
 import json, glob, numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from scipy import stats

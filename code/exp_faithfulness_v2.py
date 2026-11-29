@@ -11,7 +11,7 @@ exactly 0 on the background (Gradient*Input, IG) are artificially favoured. v2 a
                       removes the zero-background advantage
   * orders: top_first (high attribution), random, least_first (low attribution)
   * fixed-area summaries (prob after editing ~10% and ~20% of the area) in addition to AUC.
-Not run yet when written - smoke-test with tiny args first (see NEXT_STEPS.md).
+Smoke-test with tiny args first, e.g. --budgets b100 --conds real --seeds 0 --n_per_class 5 --out smoke.
 """
 import argparse
 import numpy as np, pandas as pd, torch, torch.nn.functional as F

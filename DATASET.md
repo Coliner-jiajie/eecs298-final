@@ -1,6 +1,6 @@
 # 数据集说明：MNIST（来源、构成、划分、局限）
 
-> 用于 slides 第 2–3 页、报告第 1 页、评分项 2。标"（已核对）"的事实来自 LeCun 的 MNIST 页面等资料的网页检索；标"（我们的测量）"的来自本项目 `data/split_summary.json`。
+> 标"（已核对）"的事实来自 LeCun 的 MNIST 页面等资料的网页检索；标"（我们的测量）"的来自本项目 `data/split_summary.json`。
 
 ## 来源与构成
 - **来源**：由美国国家标准与技术研究院（NIST）的两个手写数字库组合而成：Special Database 3（美国人口普查局员工书写）和 Special Database 1（高中生书写）。MNIST 创建于 1994 年。（已核对）
